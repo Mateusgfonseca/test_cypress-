@@ -1,0 +1,14 @@
+{
+  "name": "teste_cypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Mateus Fonseca",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^15.10.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open"
+  }
+}
+  
